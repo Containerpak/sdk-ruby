@@ -4,7 +4,7 @@
   "name": "Ruby SDK",
   "description": "Ruby interpreter, headers, RubyGems and Bundler.",
   "version": "3.3",
-  "image": "ghcr.io/containerpak/sdk-ruby@sha256:0c9b9d5017ea57f70fa1d8138fcfdc822ebdb0c2c8ae0972a5d1367e32f6d0fa",
+  "image": "ghcr.io/containerpak/sdk-ruby@sha256:08b0977483ddf57584b17f9416a047e09590dd36bd130fb4d642db97359a3020",
   "binaries": [
     "/usr/bin/ruby",
     "/usr/bin/gem",
